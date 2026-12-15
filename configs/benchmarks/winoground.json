@@ -1,0 +1,9 @@
+{
+  "key": "winoground",
+  "runner_benchmark_key": "winoground",
+  "dataset_path": "",
+  "image_root": "",
+  "split": "test",
+  "full_count": 400,
+  "strict_heldout_count": 400
+}

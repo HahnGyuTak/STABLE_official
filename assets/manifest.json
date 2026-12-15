@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "directions": {
+    "qwen2_vl_7b/aro": {
+      "available": false,
+      "reason": "Original CommonCorr ARO direction was overwritten upstream. Scores alone cannot reconstruct it. No alternative artifact is substituted."
+    },
+    "qwen2_vl_7b/colorswap": {
+      "available": true,
+      "path": "assets/directions/qwen2_vl_7b/colorswap_image_only_L19.pt",
+      "sha256": "198e2164477de6cb81cbeaa9d3aeb493becbed3e7081aaf4cb375b47056858c6",
+      "bytes": 15198
+    },
+    "qwen2_vl_7b/sugarcrepe": {
+      "available": true,
+      "path": "assets/directions/qwen2_vl_7b/sugarcrepe_image_only_L19.pt",
+      "sha256": "73d1439e8bdb4628427a794171858d43f2b1ff2a7b170189c851dd22d3606333",
+      "bytes": 15201
+    },
+    "llava1_5_7b/aro": {
+      "available": true,
+      "path": "assets/directions/llava1_5_7b/aro_image_only_L17.pt",
+      "sha256": "391e74a2d772b2beabee143a9496f757ea3412f8563ebda1fca5419e0467676f",
+      "bytes": 17164
+    },
+    "llava1_5_7b/colorswap": {
+      "available": true,
+      "path": "assets/directions/llava1_5_7b/colorswap_image_only_L17.pt",
+      "sha256": "886352af6da23d316f067001dd84d9d8e6c3f0fe8dc960596ff9676da310d8b4",
+      "bytes": 17246
+    },
+    "llava1_5_7b/sugarcrepe": {
+      "available": true,
+      "path": "assets/directions/llava1_5_7b/sugarcrepe_image_only_L17.pt",
+      "sha256": "41da38e7b9170977aa15ba4f352b1365956dea0361381f8c9ff15e48e4fd4390",
+      "bytes": 17249
+    }
+  },
+  "source_extractions": [
+    {
+      "module": "stable/_parser/structure.py",
+      "source_sha256": "94169677874f9c8f43d55396b7082bd5b37f8aa58488de48bc74b6d040c1fe8f",
+      "changes": "relative imports; remove command-line/path setup and historical comments; rename nominal-head provenance label"
+    },
+    {
+      "module": "stable/_parser/compound_heads.py",
+      "source_sha256": "c7fe794080050c61ee064c46f71e51e89b88aabb3a8939753a33870c96730f87",
+      "changes": "relative imports; remove command-line/path setup and historical comments; rename nominal-head provenance label"
+    },
+    {
+      "module": "stable/_parser/binding_base.py",
+      "source_sha256": "9346ffe561a6e270e707b8355b8ec11d16966d7efb3a9e947a54c6ba9ab9f49e",
+      "changes": "relative imports; remove command-line/path setup and historical comments; rename nominal-head provenance label"
+    },
+    {
+      "module": "stable/_parser/binding_rules.py",
+      "source_sha256": "76f5c532ae1544788ebe9de28314807b14ab5e945eb0938417dc723d886f22fe",
+      "changes": "relative imports; remove command-line/path setup and historical comments; rename nominal-head provenance label"
+    },
+    {
+      "module": "stable/token_mapping.py",
+      "source_sha256": "46f910da8d67ae6dc3d2b92ffc844d177ca8116f5b1eec9951839ec0e68f428b",
+      "changes": "extract matching helpers; restore production map_nodes with original-caption span precedence",
+      "map_nodes_source": "g6_diagnostic.map_nodes"
+    }
+  ],
+  "aro_identity_sha256": "0359a9778818eb3a175fd91c96cb21394655b8bac0d2fee316a436eae00638f8"
+}

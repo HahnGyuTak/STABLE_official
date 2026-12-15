@@ -1,0 +1,10 @@
+{
+  "key": "colorswap",
+  "runner_benchmark_key": "colorswap",
+  "hf_dataset_id": "stanfordnlp/colorswap",
+  "hf_revision": "3e1420f4997c46b871f0436635750f9fc6623459",
+  "split": "test",
+  "full_count": 300,
+  "strict_heldout_count": 300,
+  "calibration": {"split": "train", "count": 700, "seed": 0}
+}

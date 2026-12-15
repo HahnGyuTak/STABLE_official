@@ -1,0 +1,12 @@
+{
+  "key": "sugarcrepe_attribute",
+  "runner_benchmark_key": "sugarcrepe",
+  "dataset_path": "",
+  "image_root": "",
+  "categories": ["swap_att"],
+  "full_count": 666,
+  "strict_heldout_count": 533,
+  "split": "heldout",
+  "heldout_ids": "assets/splits/sugarcrepe_heldout_ids.txt",
+  "calibration": {"split": "heldout_complement", "count": 133, "seed": 0, "ratio": 0.2, "category": "swap_att"}
+}

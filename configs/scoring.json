@@ -1,0 +1,8 @@
+{
+  "prompt": "Does this figure show \"{text}\"? Please answer Yes or No.",
+  "scoring_protocol": "uppercase",
+  "yes_token": "Yes",
+  "no_token": "No",
+  "primary": "YesNoScore",
+  "secondary": "VQAScore"
+}

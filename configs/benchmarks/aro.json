@@ -1,0 +1,11 @@
+{
+  "key": "aro_attribute",
+  "runner_benchmark_key": "aro",
+  "dataset_path": "",
+  "image_root": "",
+  "full_count": 28748,
+  "strict_heldout_count": 28604,
+  "split": "heldout",
+  "heldout_ids": "assets/splits/aro_heldout_ids.txt",
+  "calibration": {"split": "heldout_complement", "count": 144, "seed": 0, "ratio": 0.005}
+}
